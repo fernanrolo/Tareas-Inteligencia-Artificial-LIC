@@ -11,3 +11,4 @@
 | Ejercicio_7 | [Clustering con k-medias, ejercicio 1](Ejercicio_7/01_K_medias_FernandoRodriguez.ipynb) |
 | Ejercicio_8 | [Q-learning, ejercicio 1](Ejercicio_8/entrega-q-learning_FernandoRodriguez.zip) |
 | Ejercicio_9 | [Razonamiento lógico, ejercicio 1](Ejercicio_9/entrega-razonamiento-logico_FernandoRodriguez.zip) |
+| Ejercicio_10 | [Detección de objetos con YOLO, ejercicio 1](Ejercicio_10/13_YOLO_ultralytics_FernandoRodriguez_.ipynb) |
