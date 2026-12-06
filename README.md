@@ -12,3 +12,4 @@
 | Ejercicio_8 | [Q-learning, ejercicio 1](Ejercicio_8/entrega-q-learning_FernandoRodriguez.zip) |
 | Ejercicio_9 | [Razonamiento lógico, ejercicio 1](Ejercicio_9/entrega-razonamiento-logico_FernandoRodriguez.zip) |
 | Ejercicio_10 | [Detección de objetos con YOLO, ejercicio 1](Ejercicio_10/13_YOLO_ultralytics_FernandoRodriguez_.ipynb) |
+| proyecto_final | [Proyecto final: Mi Tierra Yucatán (RAG + Agente)](proyecto_final/) |
