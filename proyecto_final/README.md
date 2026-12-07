@@ -4,8 +4,10 @@ Asistente turístico de Yucatán construido como **agente ReAct que utiliza un s
 
 **Equipo:** Oscar Eduardo Celis Chuc · Jaime Manuel Rodríguez Tzuc · Fernando Adrián Rodríguez López.
 
-> El sistema es un prototipo académico. No sustituye información oficial de los sitios turísticos. Los precios, horarios y estados de apertura cambian; antes de viajar deben confirmarse con la institución o administración correspondiente.
+## Video de demostración
+- [Ver video explicativo del proyecto](https://alumnosuady-my.sharepoint.com/:v:/r/personal/a24216418_alumnos_uady_mx/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa24216418_alumnos_uady_mx%2FDocuments%2Freunion-en-general-20261206-182505-grabacion-de-la-reunion_M9I3vtap.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQoxBD4fzL1wTrtRws__cIMcEgUDOyxD2J8Xg195-XZ0ISnd3A)
 
+> El sistema es un prototipo académico. No sustituye información oficial de los sitios turísticos. Los precios, horarios y estados de apertura cambian; antes de viajar deben confirmarse con la institución o administración correspondiente.
 ## 1. Arquitectura
 
 ```text
